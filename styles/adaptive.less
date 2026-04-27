@@ -1,0 +1,429 @@
+@import "colours";
+
+@media screen and (max-width: 1600px) {
+  .order {
+    .strawberries-second {
+      position: absolute;
+      bottom: 220px;
+      right: 250px;
+    }
+  }
+}
+
+
+@media screen and (max-width: 1280px) {
+  .container {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .strawberries-second {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1183px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 400px;
+        height: 400px;
+      }
+    }
+  }
+
+  .order {
+    .strawberries-second {
+      position: absolute;
+      bottom: 220px;
+      right: 130px;
+    }
+  }
+}
+
+@media screen and (max-width: 1098px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 350px;
+        height: 350px;
+      }
+    }
+  }
+
+  .advantages {
+    .advantages__image {
+      width: 402px;
+
+      .advantages__image-img {
+        max-width: 100%;
+      }
+    }
+
+    .advantages__items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      row-gap: 80px;
+      column-gap: 54px;
+    }
+  }
+
+  .advantage {
+    text-align: center;
+    max-width: 221px;
+    justify-items: center;
+  }
+
+  .macaroons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 136px;
+    column-gap: 29px;
+
+    .macaroons__item {
+      max-width: 263px;
+      box-sizing: border-box;
+    }
+  }
+}
+
+@media screen and (max-width: 920px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 250px;
+        height: 250px;
+        top: 90px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 200px;
+        height: 200px;
+        top: 135px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 400px;
+        height: 400px;
+        top: 25px;
+      }
+    }
+
+    .main__container {
+      display: block;
+      position: relative;
+    }
+
+    .main__title {
+      margin-bottom: 73px;
+    }
+
+    .main__action {
+      margin-top: 41px;
+      margin-bottom: 420px;
+    }
+
+    .main__image {
+      position: absolute;
+      top: 282px;
+      left: 160px;
+    }
+  }
+
+  .header {
+    .header__contacts {
+      display: none;
+    }
+  }
+
+  .advantages {
+    .advantages__info {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      text-align: center;
+    }
+
+    .advantages__title {
+      margin: 0 auto;
+    }
+
+    .advantages__text {
+      max-width: 671px;
+      line-height: 26px;
+      margin-top: 40px;
+    }
+
+    .advantages__image {
+      margin-top: 40px;
+      width: 302px;
+
+      .advantages__image-img {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .order {
+    .order__container {
+      .order__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .order__images {
+        display: none;
+      }
+
+      .order__text {
+        width: 100%;
+      }
+
+      .base-input {
+        width: 345px;
+      }
+
+      .order__btn {
+        width: 345px;
+      }
+
+      .strawberries {
+        display: none;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 280px;
+        height: 280px;
+        top: 45px;
+      }
+
+      width: 400px;
+      position: absolute;
+      top: 369px;
+      left: 114px;
+
+      .main__image-img {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .title {
+    font-size: 42px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .main {
+    .main__image {
+      &::before,
+      &::after {
+        width: 270px;
+        height: 270px;
+        top: 40px;
+      }
+
+      width: 360px;
+      position: absolute;
+      top: 470px;
+      left: 95px;
+
+      .main__image-img {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .footer {
+    .footer__container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+  }
+
+  .right {
+    order: 4;
+  }
+
+  .instagram {
+    order: 2;
+  }
+}
+
+@media screen and (max-width: 526px) {
+  .advantages {
+    .advantages__items {
+      row-gap: 45px;
+      column-gap: 23px;
+    }
+  }
+
+  .advantage {
+    max-width: 190px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    max-width: 100%;
+  }
+
+  .main {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+
+    .main__description {
+      margin: 0 auto;
+    }
+
+    .main__image {
+      width: 290px;
+      top: 540px;
+      left: 50%;
+      transform: translate(-50%);
+
+      &::before,
+      &::after {
+        width: 250px;
+        height: 250px;
+        top: 25px;
+      }
+
+      .main__image-img {
+        max-width: 100%;
+      }
+    }
+
+    .main__info {
+      max-width: 100%;
+    }
+  }
+
+  .header {
+    .menu {
+      display: none;
+
+      .menu__list {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        margin: 0 auto;
+      }
+
+      .menu__item {
+        margin: 15px 0;
+      }
+
+      .menu.open {
+        display: flex;
+        align-items: center;
+        z-index: 5;
+        opacity: 0.9;
+      }
+
+      .close {
+        display: block;
+        width: 24px;
+        height: 24px;
+        fill: @input-border;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+      }
+    }
+
+    .burger {
+      display: block;
+
+      svg {
+        width: 40px;
+        height: 22px;
+        fill: @input-border;
+      }
+    }
+  }
+
+  .advantages {
+    .advantages__items {
+      row-gap: 36px;
+      column-gap: 15px;
+    }
+  }
+
+  .advantage {
+    max-width: 165px;
+
+    .advantages__title {
+      height: 48px;
+    }
+  }
+
+  .order {
+    .strawberries-second {
+      display: none;
+    }
+
+    .strawberries {
+      top: 254px;
+      right: 32px;
+    }
+  }
+}
+
+@media screen and (max-width: 409px) {
+  .order {
+    .order__title {
+      font-size: 36px;
+    }
+
+    .base-input {
+      max-width: 310px;
+    }
+
+    .order__btn {
+      width: 310px;
+    }
+  }
+}
+
+@media screen and (max-width: 355px) {
+  .order {
+    .order__title {
+      font-size: 32px;
+    }
+
+    .strawberries {
+      top: 241px;
+    }
+  }
+}
